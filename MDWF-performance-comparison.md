@@ -56,7 +56,13 @@ The times reported here do not account for the need for a tighter tolerance with
 </tr>
 
 <tr>
-<td></td> <td>4656.3</td> <td></td> <td></td>
+<td>total QUDA</td> <td>4015</td> <td></td> <td></td>
+<td></td> <td>3243</td> <td></td> <td></td>
+<td></td> <td></td> <td></td>
+</tr>
+
+<tr>
+<td>total solve</td> <td>4656.3</td> <td></td> <td></td>
 <td></td> <td>3739.1</td> <td></td> <td></td>
 <td></td> <td></td> <td></td>
 </tr>
