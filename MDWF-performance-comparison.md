@@ -4,6 +4,8 @@ We report on performance test using the `a15m135XL` ensemble with 2 Summit nodes
 
 The time is reported in seconds and the performance is reported in GFlops.
 
+The times reported here do not account for the need for a tighter tolerance with the EES solver, but are from a fixed request of `1.e-7`.
+
 <table>
 <tr>
 <td colspan="3">OOA Prec</td>
