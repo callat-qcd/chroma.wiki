@@ -26,9 +26,9 @@ The times reported here do not account for the need for a tighter tolerance with
 </tr>
 
 <tr>
-<td>12783</td> <td>703.5</td> <td>20924</td> <td></td>
-<td>9500</td> <td>553.9</td> <td>29340</td> <td></td>
-<td></td> <td></td> <td></td>
+<td>12783</td> <td>703.5</td> <td>20924</td> <td>1.55e-06</td>
+<td>9500</td> <td>553.9</td> <td>29340</td> <td>3.64e-06</td>
+<td>10487</td> <td>618.5</td> <td>29007</td> <td>1.85e-06</td>
 </tr>
 
 <tr>
