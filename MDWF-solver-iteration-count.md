@@ -25,6 +25,8 @@ What should we do?
 With all 3, run a single source prop solve on a12m130 (or a15m135XL) and check that the solution is the same, and also how many iterations to get there.
 
 
+To compile our chroma, we had to change `mg_param.vec_infile[0] = '\0';` to `mg_param.vec_infile[0][0] = '\0';` in 3 files, and similarly for `mg_param.vec_outfile[0] = '\0';`
+
 
 
 
