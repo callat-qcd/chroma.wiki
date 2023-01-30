@@ -1,0 +1,30 @@
+We observed that on the a15m135XL (or a12m130) ensemble, a newer version of Chroma took more iterations to achieve the same solution as compared to an older version of Chroma.
+
+1. We should check if the issue still persists.
+2. If it does, we should "bifurcate" and find what Chroma commit it happens in
+
+We can check on Lassen.  Our software installation is here
+```
+/usr/workspace/coldqcd/software/callat_build_scripts
+```
+The routine that compiles our software stack is 
+```
+build_lassen_smpi_RR2.sh
+```
+where one sees that `stack_scripts/./build_chroma_quda.sh` is the file that builds our chroma.  It uses the variable `$chroma_src`, which is defined in `env.sh`, `chroma_src=chroma_callat`.  If we go to the src
+```
+/usr/workspace/coldqcd/software/src/chroma_callat
+```
+and we are on the `mdwf_lanczos` branch, which is brached off of `mdwf_production`.
+
+What should we do?
+1. compile chroma_callat from `mdwf_production` branch
+2. compile chroma_usqcd from the branch we think we forked from, `825ba0360fe0c9f96903140d91df58859c78fe09`
+3. compile latest chroma
+
+With all 3, run a single source prop solve on a12m130 (or a15m135XL) and check that the solution is the same, and also how many iterations to get there.
+
+
+
+
+
