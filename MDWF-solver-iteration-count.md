@@ -18,8 +18,8 @@ where one sees that `stack_scripts/./build_chroma_quda.sh` is the file that buil
 and we are on the `mdwf_lanczos` branch, which is brached off of `mdwf_production`.
 
 What should we do?
-1. compile chroma_callat from `mdwf_production` branch
-2. compile chroma_usqcd from the branch we think we forked from, `825ba0360fe0c9f96903140d91df58859c78fe09`
+1. compile `chroma_callat_ah` from `mdwf_production` branch
+2. compile `chroma_usqcd` from the branch we think we forked from, `825ba0360fe0c9f96903140d91df58859c78fe09`
 3. compile latest chroma
 
 With all 3, run a single source prop solve on a12m130 (or a15m135XL) and check that the solution is the same, and also how many iterations to get there.
