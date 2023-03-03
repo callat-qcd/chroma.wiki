@@ -3,6 +3,27 @@ We observed that on the a15m135XL (or a12m130) ensemble, a newer version of Chro
 1. We should check if the issue still persists.
 2. If it does, we should "bifurcate" and find what Chroma commit it happens in
 
+
+- [3 March tests](#3-march)
+- [Lassen Installation](#lassen-installation)
+
+
+### 3 March
+Henry and I tried all 3 versions of the code: mdwf_lanczos with MAT solution, mdwf_production, chroma, and all three have Chroma fail the solution check (the reported residual is O(0.5) instead of the requested 5e-4 using the test input file
+```
+/usr/workspace/coldqcd/c51/x_files/project_2/test_mdwf/solver_iter/xml/a15m135XL_prop.fast.new.ini.xml
+```
+
+The plan is to get an OLD Chroma
+```
+commit 825ba0360fe0c9f96903140d91df58859c78fe09
+Author: Balint Joo <bjoo@jlab.org>
+Date:   Wed Jan 3 10:06:06 2018 -0500
+```
+and find a QUDA from that time, and run the test, and try and figure out when the test starts failing.
+
+
+### Lassen Installation
 We can check on Lassen.  Our software installation is here
 ```
 /usr/workspace/coldqcd/software/callat_build_scripts
