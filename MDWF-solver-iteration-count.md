@@ -3,9 +3,23 @@ We observed that on the a15m135XL (or a12m130) ensemble, a newer version of Chro
 1. We should check if the issue still persists.
 2. If it does, we should "bifurcate" and find what Chroma commit it happens in
 
-
+- [test chroma/quda](#chroma-quda-solution-check)
 - [3 March tests](#3-march)
 - [Lassen Installation](#lassen-installation)
+
+
+## Chroma Quda Solution check
+using the UNPRECONDITIONED_NEF
+- `/usr/workspace/coldqcd/software/lassen_smpi_RR2/install/chroma_callat_gpu/bin/chroma
+- `xml/48c64_weakfield.mat.ini.xml`
+
+`randomly`, the solution check says that s=0 source is 0 and s=L5-1 is non zero
+```
+| r[0] | = 2.41868299013787e-05 | b[0] | = 0 |r|/|b|[0] = inf
+...
+| r[23] | = 0.00288527063196605 | b[23] | = 3.50324065066468
+```
+
 
 
 ## 3 March
